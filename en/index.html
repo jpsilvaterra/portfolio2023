@@ -3,945 +3,376 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>João Pedro Terra · UX & Product Designer</title>
     <meta name="description"
-        content="João Pedro Silva Terra, UX &amp; Product Designer with a background in Software Engineering and Digital Performance Marketing. UX Designer at TOTVS.">
+        content="João Pedro Silva Terra, UX & Product Designer, software engineer and growth specialist. R$2.2M in paid media managed and R$32M in revenue generated for clients.">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta property="og:title" content="João Pedro Terra · UX & Product Designer">
+    <meta property="og:description" content="Design you can feel, code that works, results that show up in revenue.">
+    <meta property="og:image" content="../img/opt/portrait.webp">
     <link rel="alternate" hreflang="pt-br" href="../index.html">
     <link rel="alternate" hreflang="en" href="./index.html">
-    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="../css/style.css">
-    <title>João Pedro Terra | UX &amp; Product Designer</title>
+    <link rel="icon" href="../img/logo.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter+Tight:wght@300..600&display=swap">
+    <link rel="preload" as="image" href="../img/opt/portrait.webp">
+    <link rel="stylesheet" href="../css/main.css">
+    <script>
+        document.documentElement.classList.add('js');
+        try { if (sessionStorage.getItem('jpt-seen')) document.documentElement.classList.add('seen'); } catch (e) {}
+    </script>
 </head>
 
 <body>
+    <a class="skip" href="#work">Skip to projects</a>
 
-    <!-- HEADER -->
-    <header class="header" id="header">
-        <nav class="nav">
-            <div class="nav__container">
-                <a href="#home" class="nav__brand" aria-label="Home">João Pedro S. Terra</a>
-                <div class="nav__right">
-                    <ul class="nav__list" id="nav-list" role="menu">
-                        <li><a href="#about" class="nav__link">About</a></li>
-                        <li><a href="#experience" class="nav__link">Experience</a></li>
-                        <li><a href="#projects" class="nav__link">Projects</a></li>
-                        <li><a href="#services" class="nav__link">Services</a></li>
-                        <li><a href="#skills" class="nav__link">Skills</a></li>
-                        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
-                    </ul>
-                    <a href="../index.html" class="lang-switch" aria-label="Ver esta página em português">
-                        <span class="lang-switch__flag">🇧🇷</span> PT
-                    </a>
-                </div>
-                <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
-                    <span class="nav__bar"></span>
-                    <span class="nav__bar"></span>
-                    <span class="nav__bar"></span>
-                </button>
-            </div>
-        </nav>
+    <div class="loader" aria-hidden="true">
+        <div class="loader__inner">
+            <span class="loader__name">João Pedro Terra</span>
+            <span class="loader__wait"><span class="dot" aria-hidden="true"></span>Loading, please wait</span>
+            <span class="loader__count"><span data-loader-count>000</span></span>
+            <span class="loader__role">UX · Product · Dev · Growth</span>
+        </div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+    <header class="header">
+        <a href="#home" class="header__logo" data-magnetic aria-label="Home">JPT<sup>©</sup></a>
+        <p class="header__mid"><span>UX &amp; Product Designer</span><span>Ourinhos, BR <time data-clock>--:--</time></span></p>
+        <div class="header__end">
+            <a class="header__lang" href="../index.html" hreflang="pt-br" lang="pt-br">PT</a>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-magnetic>
+                <span class="menu-btn__label">Menu</span>
+                <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+            </button>
+        </div>
     </header>
 
-    <main>
-
-        <!-- HERO -->
-        <section class="hero" id="home">
-            <div class="hero__container">
-                <div class="hero__content">
-                    <span class="hero__tag">UX &amp; Product Designer · Software Engineer</span>
-                    <h1 class="hero__name">João Pedro<br>Silva Terra</h1>
-                    <p class="hero__tagline">Product Designer | Software Engineer | Performance Marketing</p>
-                    <div class="hero__actions">
-                        <a href="#projects" class="btn btn--primary">View projects</a>
-                        <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank"
-                            class="btn btn--outline" aria-label="LinkedIn">
-                            <i class="fa-brands fa-linkedin"></i> LinkedIn
-                        </a>
-                    </div>
-                    <div class="hero__socials">
-                        <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank"
-                            aria-label="LinkedIn" class="hero__social-link">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/jpsilvaterra" target="_blank" aria-label="GitHub"
-                            class="hero__social-link">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                        <a href="https://www.behance.net/joaopedroterra" target="_blank" aria-label="Behance"
-                            class="hero__social-link">
-                            <i class="fa-brands fa-behance"></i>
-                        </a>
-                        <a href="https://www.instagram.com/joao.pedro.terra/" target="_blank" aria-label="Instagram"
-                            class="hero__social-link">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="hero__image-wrap">
-                    <img src="../img/foto_perfil.png" alt="João Pedro Terra UX Designer" class="hero__image">
-                </div>
-            </div>
-        </section>
-
-        <!-- STATS -->
-        <div class="stats-bar">
-            <div class="stats-bar__container">
-                <div class="stat">
-                    <span class="stat__number">10<span class="stat__plus">+</span></span>
-                    <span class="stat__label">Years in tech</span>
-                </div>
-                <div class="stat">
-                    <span class="stat__number">3<span class="stat__plus">+</span></span>
-                    <span class="stat__label">Years as UX Designer</span>
-                </div>
-                <div class="stat">
-                    <span class="stat__number">US$280K<span class="stat__plus">+</span></span>
-                    <span class="stat__label">Managed in paid media</span>
-                </div>
-                <div class="stat">
-                    <span class="stat__number">50<span class="stat__plus">+</span></span>
-                    <span class="stat__label">Projects delivered</span>
-                </div>
-                <div class="stat">
-                    <span class="stat__number">30<span class="stat__plus">+</span></span>
-                    <span class="stat__label">Certifications &amp; licenses</span>
-                </div>
-            </div>
+    <nav class="menu" id="menu" aria-label="Menu">
+        <ul class="menu__list">
+            <li><a href="#work" class="menu__link"><span class="menu__num">01</span><span class="menu__text">Work</span></a></li>
+            <li><a href="#archive" class="menu__link"><span class="menu__num">02</span><span class="menu__text">Archive</span></a></li>
+            <li><a href="#experience" class="menu__link"><span class="menu__num">03</span><span class="menu__text">Experience</span></a></li>
+            <li><a href="#education" class="menu__link"><span class="menu__num">04</span><span class="menu__text">Education</span></a></li>
+            <li><a href="#contact" class="menu__link"><span class="menu__num">05</span><span class="menu__text">Contact</span></a></li>
+        </ul>
+        <div class="menu__foot">
+            <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.behance.net/joaopedroterra" target="_blank" rel="noopener">Behance</a>
+            <a href="https://github.com/jpsilvaterra" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.instagram.com/joao.pedro.terra/" target="_blank" rel="noopener">Instagram</a>
         </div>
+    </nav>
 
-        <!-- ABOUT -->
-        <section class="section about" id="about">
-            <div class="about__container">
-                <div class="about__image-wrap">
-                    <img src="../img/foto_perfil.png" alt="João Pedro Terra" class="about__image">
-                </div>
-                <div class="about__content">
-                    <span class="section__label"><i class="fa-solid fa-user"></i> About Me</span>
-                    <h2 class="section__title">UX Designer with<br>a Business Mindset</h2>
-                    <p class="about__text">
-                        I'm a UX Designer with a Bachelor's degree in Software Engineering from UNIFIO and 2.5 years
-                        of experience at TOTVS, where I worked on modernizing complex systems, researching with users
-                        with special needs, and building component libraries. I develop in JavaScript, Java, and
-                        Flutter, and use applied AI with Claude Code and N8N, which lets me go from concept to
-                        implementation without depending on another team.
-                    </p>
-                    <p class="about__text">
-                        Beyond product and design, I've also worked as a performance marketing professional: I
-                        managed over US$280K in paid media for third-party clients and my own ventures,
-                        and sold over US$19K in physical products and digital products worldwide. I ran all of
-                        it independently: product development, marketing, copywriting, and support, which gives me
-                        a rare perspective. I design thinking about conversion, retention, and real impact, not just
-                        pretty interfaces.
-                    </p>
-                    <div class="about__actions">
-                        <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank"
-                            class="btn btn--primary" aria-label="LinkedIn">
-                            <i class="fa-brands fa-linkedin"></i> LinkedIn
-                        </a>
-                        <button class="btn btn--outline botaoCopiar" value="jpsilvaterra.js@gmail.com" type="button"
-                            aria-label="Copy email">
-                            Copy email
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <main id="content">
 
-        <!-- EXPERIENCE -->
-        <section class="section experience" id="experience">
-            <div class="exp__container">
-                <div class="exp__header">
-                    <span class="section__label"><i class="fa-solid fa-clock-rotate-left"></i> Journey</span>
-                    <h2 class="section__title">Qualifications &amp;<br>Experience</h2>
-                </div>
-
-                <div class="tab-bar">
-                    <button class="tab-btn tab-btn--active" data-tab="work" aria-label="Professional experience">
-                        <i class="fa-solid fa-briefcase"></i> Experience
-                    </button>
-                    <button class="tab-btn" data-tab="education" aria-label="Academic background">
-                        <i class="fa-solid fa-graduation-cap"></i> Education
-                    </button>
-                </div>
-
-                <!-- WORK -->
-                <div class="tab-content" id="work">
-                    <div class="exp-card exp-card--featured">
-                        <div class="exp-card__header">
-                            <div class="exp-card__company-info">
-                                <img src="../img/totvs-logo.png" alt="TOTVS" class="exp-card__logo">
-                                <div>
-                                    <h3 class="exp-card__role">UX Designer</h3>
-                                    <p class="exp-card__company">TOTVS <span class="exp-card__tenure">· 2 yrs 5
-                                            mos</span></p>
-                                    <p class="exp-card__period">
-                                        <i class="fa-regular fa-calendar"></i> Oct 2023 – Feb 2026 · Assis, SP, Brazil
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                        <ul class="exp-card__list">
-                            <li>Prototyping for core, mobile, legacy, and client-server software (Figma and Miro)</li>
-                            <li>Modernized legacy interfaces with a focus on usability and accessibility</li>
-                            <li>Conducted heuristic analyses and user research with users with special needs (color
-                                blindness)</li>
-                            <li>Built a component library for legacy products</li>
-                            <li>UX Strategy and UX Research: user validation and testing</li>
-                            <li>Created and improved materials for strategic presentations</li>
-                        </ul>
-                    </div>
-
-                    <div class="exp-card">
-                        <div class="exp-card__header">
-                            <div class="exp-card__company-info">
-                                <img src="../img/Logo-Alares.png" alt="Webby Internet / Alares" class="exp-card__logo">
-                                <div>
-                                    <h3 class="exp-card__role">Mid-Level Digital Performance Analyst</h3>
-                                    <p class="exp-card__company">Webby Internet (Alares)</p>
-                                    <p class="exp-card__period">
-                                        <i class="fa-regular fa-calendar"></i> Sep 2022 – Oct 2023 · Ourinhos, SP,
-                                        Brazil
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                        <ul class="exp-card__list">
-                            <li>Managed paid media (Meta, Google, LinkedIn, and TikTok Ads)</li>
-                            <li>Researched and analyzed audiences, funnels, and customer flow</li>
-                            <li>SEO, basic web development, and landing pages</li>
-                            <li>Analyzed KPIs using RD Station CRM &amp; Marketing</li>
-                            <li>Coordinated and negotiated with outsourced agencies</li>
-                            <li>Actively participated in the company's sale audit</li>
-                        </ul>
-                    </div>
-
-                    <div class="exp-card">
-                        <div class="exp-card__header">
-                            <div class="exp-card__company-info">
-                                <div class="exp-card__logo-placeholder">
-                                    <i class="fa-solid fa-rocket"></i>
-                                </div>
-                                <div>
-                                    <h3 class="exp-card__role">Digital Performance &amp; Growth Specialist ·
-                                        Freelance</h3>
-                                    <p class="exp-card__company">Various Clients · Marca Protegida, Empire
-                                        Odontologia, and others</p>
-                                    <p class="exp-card__period">
-                                        <i class="fa-regular fa-calendar"></i> Jan 2017 – Present · Remote
-                                    </p>
-                                </div>
-                            </div>
-                            <span class="exp-card__badge">Current</span>
-                        </div>
-                        <ul class="exp-card__list">
-                            <li><strong>US$19K+ in digital products sold</strong> across Brazil, Europe, the
-                                US, and LATAM, running the entire operation independently: product, copy, traffic,
-                                and support</li>
-                            <li><strong>Global e-commerce operation with 3,000+ orders</strong> managed
-                                end-to-end across Europe, the US, LATAM, and Brazil: product, ads, support, and logistics</li>
-                            <li><strong>US$280K+ in paid media managed</strong> for clients across
-                                multiple industries using Meta Ads, Google Ads, and Taboola Ads</li>
-                            <li>Ran campaigns for <strong>Marca Protegida</strong> (franchise network) covering 22+
-                                cities across every state in Brazil, managing Google Ads and landing pages per
-                                location</li>
-                            <li>Managed paid traffic for <strong>Empire Odontologia</strong> focused on reducing CPA
-                                and increasing qualified bookings</li>
-                            <li>Built conversion-optimized websites and landing pages with full tracking (GTM, Pixel,
-                                GA4)</li>
-                            <li>Edited professional video and images for high-performing ad creatives</li>
-                            <li>Automated processes and marketing workflows with AI (Claude, N8N, OpenAI) to scale
-                                digital operations</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- EDUCATION -->
-                <div class="tab-content hidden" id="education">
-                    <!-- ACADEMIC -->
-                    <p class="edu-section-title">Academic</p>
-                    <div class="edu-grid edu-grid--academic">
-                        <div class="edu-card edu-card--academic edu-card--highlight">
-                            <div class="edu-card__header">
-                                <img src="../img/unifio.svg" alt="UNIFIO" class="edu-card__logo edu-card__logo--lg">
-                                <div>
-                                    <h3 class="edu-card__course">Software Engineering <span
-                                            class="edu-card__degree">Bachelor's Degree</span></h3>
-                                    <p class="edu-card__institution">Centro Universitário de Ourinhos (UNIFIO)</p>
-                                    <p class="edu-card__period"><i class="fa-regular fa-calendar"></i> 2021 – 2025</p>
-                                </div>
-                            </div>
-                            <span class="edu-card__status edu-card__status--done">Completed</span>
-                        </div>
-                        <div class="edu-card edu-card--academic">
-                            <div class="edu-card__header">
-                                <div class="edu-card__icon edu-card__icon--lg"><i
-                                        class="fa-solid fa-graduation-cap"></i></div>
-                                <div>
-                                    <h3 class="edu-card__course">Mechatronics Engineering</h3>
-                                    <p class="edu-card__institution">Instituto Federal do Paraná (IFPR)</p>
-                                    <p class="edu-card__period"><i class="fa-regular fa-calendar"></i> 2020 – 2022</p>
-                                </div>
-                            </div>
-                            <span class="edu-card__status">Paused to pursue Software Engineering</span>
-                        </div>
-                        <div class="edu-card edu-card--academic">
-                            <div class="edu-card__header">
-                                <img src="../img/etec.svg" alt="ETEC" class="edu-card__logo edu-card__logo--lg">
-                                <div>
-                                    <h3 class="edu-card__course">Technical Degree in Web Information Technology</h3>
-                                    <p class="edu-card__institution">ETEC - Escola Técnica Estadual de São Paulo</p>
-                                    <p class="edu-card__period"><i class="fa-regular fa-calendar"></i> 2016 – 2019</p>
-                                </div>
-                            </div>
-                            <span class="edu-card__status edu-card__status--done">Completed</span>
-                        </div>
-                    </div>
-
-                    <!-- CERTIFICATIONS -->
-                    <p class="edu-section-title">Certifications</p>
-                    <div class="edu-grid">
-                        <div class="edu-card">
-                            <div class="edu-card__header">
-                                <div class="edu-card__icon"><i class="fa-brands fa-aws"></i></div>
-                                <div>
-                                    <h3 class="edu-card__course">AWS - Amazon Web Services</h3>
-                                    <p class="edu-card__institution">Amazon</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="edu-card">
-                            <div class="edu-card__header">
-                                <div class="edu-card__icon"><i class="fa-solid fa-database"></i></div>
-                                <div>
-                                    <h3 class="edu-card__course">Oracle Database</h3>
-                                    <p class="edu-card__institution">Oracle</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="edu-card">
-                            <div class="edu-card__header">
-                                <div class="edu-card__icon"><i class="fa-brands fa-redhat"></i></div>
-                                <div>
-                                    <h3 class="edu-card__course">Red Hat Linux</h3>
-                                    <p class="edu-card__institution">Red Hat</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="edu-card">
-                            <div class="edu-card__header">
-                                <div class="edu-card__icon"><i class="fa-solid fa-language"></i></div>
-                                <div>
-                                    <h3 class="edu-card__course">Advanced English</h3>
-                                    <p class="edu-card__institution">Wizard by Pearson</p>
-                                    <p class="edu-card__period"><i class="fa-regular fa-calendar"></i> 2014 – 2018</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- ADDITIONAL COURSES -->
-                    <p class="edu-section-title">Additional Courses</p>
-                    <div class="edu-grid edu-grid--compact">
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">Design Thinking: Enabling Solutions</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">Working with Git and GitLab in Practice</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">JavaScript – Fundamentals &amp; Modern</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">OOP, Exceptions, and Databases with PHP</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">Agile Projects with SCRUM</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-rocket"></i> Rocketseat</span>
-                            <h3 class="edu-card__course--sm">Ignite: React &amp; React Native</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> OneBitCode</span>
-                            <h3 class="edu-card__course--sm">JavaScript Fullstack · 116h</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> OneBitCode</span>
-                            <h3 class="edu-card__course--sm">BootCamp React &amp; Ruby Fullstack</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> ViasoftKorp</span>
-                            <h3 class="edu-card__course--sm">Angular Mentorship · 28h</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">Inter Orange Tech+ BackEnd · 86h</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO</span>
-                            <h3 class="edu-card__course--sm">Pottencial .NET Developer · 96h</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-code"></i> DIO · iFood</span>
-                            <h3 class="edu-card__course--sm">Potência Tech Java Beginners</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
-                            <h3 class="edu-card__course--sm">Essential PHP with MySQL</h3>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-graduation-cap"></i> Alura</span>
-                            <h3 class="edu-card__course--sm">UX Design Program</h3>
-                            <p class="edu-card__institution--sm">Alura · Dec 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-graduation-cap"></i> Alura</span>
-                            <h3 class="edu-card__course--sm">UX Research: Evaluating Interfaces with Heuristics</h3>
-                            <p class="edu-card__institution--sm">Alura · Dec 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-graduation-cap"></i> Alura</span>
-                            <h3 class="edu-card__course--sm">SQL Program with Oracle MySQL Server</h3>
-                            <p class="edu-card__institution--sm">Alura · Dec 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-graduation-cap"></i> Alura</span>
-                            <h3 class="edu-card__course--sm">Figma: Getting to Know the Tool</h3>
-                            <p class="edu-card__institution--sm">Alura · Nov 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-building-columns"></i> Santander</span>
-                            <h3 class="edu-card__course--sm">Santander Bootcamp 2023 - Fullstack Java+Angular</h3>
-                            <p class="edu-card__institution--sm">Santander Brazil · 115h · Oct 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-building-columns"></i> FIAP</span>
-                            <h3 class="edu-card__course--sm">Design Thinking</h3>
-                            <p class="edu-card__institution--sm">FIAP · 40h · Sep 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-building-columns"></i> FIAP</span>
-                            <h3 class="edu-card__course--sm">User Experience</h3>
-                            <p class="edu-card__institution--sm">FIAP · 60h · Aug 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-brands fa-microsoft"></i> Microsoft</span>
-                            <h3 class="edu-card__course--sm">Bootcamp Microsoft Dynamics 365</h3>
-                            <p class="edu-card__institution--sm">Microsoft · 95h · Jul 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-building-columns"></i> FIAP</span>
-                            <h3 class="edu-card__course--sm">Business Intelligence (BI)</h3>
-                            <p class="edu-card__institution--sm">FIAP · 40h · Jun 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-building-columns"></i> FIAP</span>
-                            <h3 class="edu-card__course--sm">DevOps &amp; Agile Culture</h3>
-                            <p class="edu-card__institution--sm">FIAP · 60h · Jun 2023</p>
-                        </div>
-                        <div class="edu-card edu-card--compact">
-                            <span class="edu-card__logo-sm"><i class="fa-solid fa-utensils"></i> iFood</span>
-                            <h3 class="edu-card__course--sm">Potência Tech Angular Developer</h3>
-                            <p class="edu-card__institution--sm">iFood · 75h · Apr 2023</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="section projects" id="projects">
-            <div class="projects__container">
-                <div class="projects__header">
-                    <span class="section__label"><i class="fa-solid fa-folder-open"></i> Portfolio</span>
-                    <h2 class="section__title">Projects</h2>
-                </div>
-                <h3 class="projects__subtitle">Full-Cycle · Website + Traffic</h3>
-                <div class="projects__grid">
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/marcaprotegida-site.png" alt="Marca Protegida website"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Full-Cycle · Website + Traffic</span>
-                            <h3 class="project-card__title">Marca Protegida</h3>
-                            <p class="project-card__desc">Corporate website for a trademark and patent registration
-                                company. Strategy, advanced tracking (GTM, Pixel, GA4, Hotjar), and paid traffic
-                                management built 100% by me, end-to-end.</p>
-                            <div class="project-card__actions">
-                                <a href="https://marcaprotegida.shop/" target="_blank" class="btn btn--primary"
-                                    aria-label="View Marca Protegida website">
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> View site
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/msconstrutora-site.png" alt="MS Construtora website"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Full-Cycle · Website + Traffic</span>
-                            <h3 class="project-card__title">MS Construtora</h3>
-                            <p class="project-card__desc">Corporate website built for MS Construtora, with advanced
-                                tracking (GTM, Pixel, GA4, Hotjar) and paid traffic management created end-to-end for
-                                the client.</p>
-                            <div class="project-card__actions">
-                                <a href="https://adrianamaziero.com.br/" target="_blank" class="btn btn--primary"
-                                    aria-label="View MS Construtora website">
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> View site
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <h3 class="projects__subtitle">UX/UI Design</h3>
-                <div class="projects__grid projects__grid--ux">
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/AgroTechBehance.png" alt="AgroTech Agribusiness Website"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">UX/UI Design · Case Study</span>
-                            <h3 class="project-card__title">AgroTech</h3>
-                            <p class="project-card__desc">Redesign of a corporate website for an agtech company, with
-                                a modern visual identity focused on lead conversion.</p>
-                            <div class="project-card__actions">
-                                <a href="https://www.behance.net/gallery/208975761/AgroTech-Site-Agro"
-                                    target="_blank" class="btn btn--primary" aria-label="View on Behance">
-                                    <i class="fa-brands fa-behance"></i> Behance
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/WildRiftBehance.png" alt="League of Legends Wild Rift Landing Page"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">UX/UI Design · Landing Page</span>
-                            <h3 class="project-card__title">Wild Rift Landing Page</h3>
-                            <p class="project-card__desc">Immersive landing page for League of Legends: Wild Rift,
-                                with high-impact gaming visuals and a cinematic experience.</p>
-                            <div class="project-card__actions">
-                                <a href="https://www.behance.net/gallery/209408355/League-of-Legends-Wild-Rift-Landing-Page"
-                                    target="_blank" class="btn btn--primary" aria-label="View on Behance">
-                                    <i class="fa-brands fa-behance"></i> Behance
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/MPBehance.png" alt="Marca Protegida Landing Page"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">UX/UI Design · Performance</span>
-                            <h3 class="project-card__title">Marca Protegida</h3>
-                            <p class="project-card__desc">Landing page for a franchise network focused on qualified
-                                lead capture, part of the paid traffic operation spanning 22+ cities.</p>
-                            <div class="project-card__actions">
-                                <a href="https://www.behance.net/gallery/209181241/Landing-Page-Marca-Protegida"
-                                    target="_blank" class="btn btn--primary" aria-label="View on Behance">
-                                    <i class="fa-brands fa-behance"></i> Behance
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <h3 class="projects__subtitle">Code</h3>
-                <div class="projects__grid">
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/humanflight.png" alt="Human Flight Bootstrap Landing Page"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · Bootstrap</span>
-                            <h3 class="project-card__title">Human Flight</h3>
-                            <p class="project-card__desc">Responsive landing page for an airline, built with
-                                Bootstrap and front-end best practices.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/HumanFlightBootstrap" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://jpsilvaterra.github.io/HumanFlightBootstrap/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/BuscaCep.png" alt="BuscaCEP React" class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · React</span>
-                            <h3 class="project-card__title">BuscaCEP</h3>
-                            <p class="project-card__desc">React app for Brazilian postal code lookup via the
-                                Correios API, with clean UX and real-time feedback.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/BuscaCEPReact" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://busca-cep-react-beryl.vercel.app/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/reactiphonecalculator.png" alt="iPhone Calculator React"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · React</span>
-                            <h3 class="project-card__title">iPhone Calculator</h3>
-                            <p class="project-card__desc">Calculator with a faithful iPhone design, built in React
-                                with complete operation logic.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/iphonecalculator" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://iphonecalculator-fawn.vercel.app/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/todolistangular.png" alt="To-do List Angular"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · Angular</span>
-                            <h3 class="project-card__title">To-do List</h3>
-                            <p class="project-card__desc">Task management app built with Angular, local persistence,
-                                and a minimalist UX focused on productivity.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/To-do-list-Angular-App" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://to-do-list-angular-app.vercel.app/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/pokedexangular.png" alt="Pokédex Angular" class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · Angular</span>
-                            <h3 class="project-card__title">Pokédex</h3>
-                            <p class="project-card__desc">Interactive Pokédex consuming the PokéAPI with Angular,
-                                real-time search and filtering.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra" target="_blank" class="btn btn--ghost"
-                                    aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://pokedex-angular-seven.vercel.app/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/loginscreen.png" alt="Login Screen" class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Front-End · HTML/CSS/JS</span>
-                            <h3 class="project-card__title">Login Screen</h3>
-                            <p class="project-card__desc">Modern, responsive login screen with smooth animations and
-                                clean design in HTML, CSS, and JavaScript.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/frontendloginform" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://jpsilvaterra.github.io/frontendloginform/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/indewatt.png" alt="Indewatt Parking Sensor"
-                                class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">IoT · Hardware</span>
-                            <h3 class="project-card__title">Indewatt Parking Sensor</h3>
-                            <p class="project-card__desc">IoT parking sensor system with a web interface for
-                                real-time monitoring.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra/Indewatt---Parking-Sensor" target="_blank"
-                                    class="btn btn--ghost" aria-label="GitHub"><i
-                                        class="fa-brands fa-github"></i> GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-card__img-wrap">
-                            <img src="../img/agilizaunifio.png" alt="Agiliza UniFIO" class="project-card__image">
-                            <div class="project-card__overlay">
-                                <span class="project-card__view-label">View Project</span>
-                            </div>
-                        </div>
-                        <div class="project-card__info">
-                            <span class="project-card__tag">Full-Stack · PHP</span>
-                            <h3 class="project-card__title">Agiliza UniFIO</h3>
-                            <p class="project-card__desc">University system for queue and service management with a
-                                PHP admin interface.</p>
-                            <div class="project-card__actions">
-                                <a href="https://github.com/jpsilvaterra" target="_blank" class="btn btn--ghost"
-                                    aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
-                                <a href="https://agilizaunifio.000webhostapp.com/" target="_blank"
-                                    class="btn btn--primary" aria-label="View site">View site</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="projects__cta">
-                    <a href="https://github.com/jpsilvaterra" target="_blank" class="btn btn--outline"
-                        aria-label="See more projects on GitHub">
-                        <i class="fa-brands fa-github"></i> See more on GitHub
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICES -->
-        <section class="section services" id="services">
-            <div class="services__container">
-                <div class="services__header">
-                    <span class="section__label"><i class="fa-solid fa-star"></i> Services</span>
-                    <h2 class="section__title">What I Deliver</h2>
-                    <p class="section__description">From research to delivery, focused on usability, business, and
-                        results.</p>
-                </div>
-                <div class="services__grid">
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-brands fa-figma"></i></div>
-                        <h3 class="service-card__title">UX Design &amp; Prototyping</h3>
-                        <p class="service-card__desc">Research, wireframes, and high-fidelity prototypes in Figma.
-                            From concept to handoff, with a focus on usability and accessibility.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-magnifying-glass"></i></div>
-                        <h3 class="service-card__title">UX Research</h3>
-                        <p class="service-card__desc">Qualitative and quantitative research, usability testing,
-                            heuristic analysis, and accessibility evaluation with real users.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-layer-group"></i></div>
-                        <h3 class="service-card__title">Design Systems</h3>
-                        <p class="service-card__desc">Building scalable component libraries and design systems that
-                            ensure consistency across complex and legacy products.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-chart-line"></i></div>
-                        <h3 class="service-card__title">Digital Performance</h3>
-                        <p class="service-card__desc">Meta Ads, Google Ads, Taboola Ads, and <strong>US$280K+
-                                managed in paid media</strong>. Website and landing page creation, tracking
-                            (GTM, Pixel, GA4), video and image editing for high-converting creatives across dozens of
-                            client campaigns.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-code"></i></div>
-                        <h3 class="service-card__title">Web Development</h3>
-                        <p class="service-card__desc">Building websites, landing pages, and web applications with
-                            HTML, CSS, JavaScript, and React. Focused on performance, responsiveness, and best
-                            practices.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-gears"></i></div>
-                        <h3 class="service-card__title">Software Engineering</h3>
-                        <p class="service-card__desc">Architecture and development of robust solutions with Java,
-                            JavaScript, and Flutter. Software Engineering background applied to real-world products.
-                        </p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><i class="fa-solid fa-robot"></i></div>
-                        <h3 class="service-card__title">AI Automation</h3>
-                        <p class="service-card__desc">Building automation flows and agents with N8N, Claude, OpenAI,
-                            and Make.com. Marketing, support, and operations processes scaled with applied AI.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section class="section skills" id="skills">
-            <div class="skills__container">
-                <span class="section__label"><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp;
-                    Technologies</span>
-                <h2 class="section__title">Skills</h2>
-                <div class="skills__categories">
-                    <div class="skills__category">
-                        <h3 class="skills__cat-title">UX Design</h3>
-                        <div class="skills__tags">
-                            <span class="skill-tag"><i class="fa-brands fa-figma"></i> Figma</span>
-                            <span class="skill-tag"><i class="fa-solid fa-diagram-project"></i> Miro</span>
-                            <span class="skill-tag"><i class="fa-solid fa-lightbulb"></i> Design Thinking</span>
-                            <span class="skill-tag"><i class="fa-solid fa-magnifying-glass"></i> UX Research</span>
-                            <span class="skill-tag"><i class="fa-solid fa-bullseye"></i> UX Strategy</span>
-                            <span class="skill-tag"><i class="fa-solid fa-wheelchair"></i> Accessibility</span>
-                            <span class="skill-tag"><i class="fa-solid fa-layer-group"></i> Design Systems</span>
-                            <span class="skill-tag"><i class="fa-solid fa-list-check"></i> Heuristic Analysis</span>
-                        </div>
-                    </div>
-                    <div class="skills__category">
-                        <h3 class="skills__cat-title">Development</h3>
-                        <div class="skills__tags">
-                            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
-                            <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
-                            <span class="skill-tag"><i class="fa-brands fa-square-js"></i> JavaScript</span>
-                            <span class="skill-tag"><i class="fa-brands fa-react"></i> React</span>
-                            <span class="skill-tag"><i class="fa-brands fa-node-js"></i> Node.js</span>
-                            <span class="skill-tag"><i class="fa-brands fa-java"></i> Java</span>
-                            <span class="skill-tag"><i class="fa-solid fa-mobile-screen"></i> Flutter</span>
-                            <span class="skill-tag"><i class="fa-brands fa-angular"></i> Angular</span>
-                        </div>
-                    </div>
-                    <div class="skills__category">
-                        <h3 class="skills__cat-title">Digital Performance</h3>
-                        <div class="skills__tags">
-                            <span class="skill-tag"><i class="fa-brands fa-google"></i> Google Ads</span>
-                            <span class="skill-tag"><i class="fa-brands fa-facebook"></i> Meta Ads</span>
-                            <span class="skill-tag"><i class="fa-solid fa-bullseye"></i> Taboola Ads</span>
-                            <span class="skill-tag"><i class="fa-brands fa-tiktok"></i> TikTok Ads</span>
-                            <span class="skill-tag"><i class="fa-brands fa-linkedin"></i> LinkedIn Ads</span>
-                            <span class="skill-tag"><i class="fa-solid fa-chart-bar"></i> Google Analytics</span>
-                            <span class="skill-tag"><i class="fa-solid fa-tag"></i> GTM / Pixel / GA4</span>
-                            <span class="skill-tag"><i class="fa-solid fa-filter"></i> RD Station</span>
-                            <span class="skill-tag"><i class="fa-solid fa-chart-bar"></i> SEO</span>
-                            <span class="skill-tag"><i class="fa-solid fa-film"></i> Video Editing</span>
-                            <span class="skill-tag"><i class="fa-solid fa-image"></i> Image Editing</span>
-                            <span class="skill-tag"><i class="fa-solid fa-globe"></i> Website Creation</span>
-                        </div>
-                    </div>
-                    <div class="skills__category">
-                        <h3 class="skills__cat-title">AI &amp; Automation</h3>
-                        <div class="skills__tags">
-                            <span class="skill-tag"><i class="fa-solid fa-robot"></i> Claude / Claude Code</span>
-                            <span class="skill-tag"><i class="fa-solid fa-gears"></i> N8N</span>
-                            <span class="skill-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> OpenAI</span>
-                            <span class="skill-tag"><i class="fa-solid fa-diagram-project"></i> Make.com</span>
-                            <span class="skill-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Figma Make</span>
-                            <span class="skill-tag"><i class="fa-brands fa-aws"></i> AWS</span>
-                            <span class="skill-tag"><i class="fa-solid fa-code-branch"></i> Git / GitLab</span>
-                        </div>
-                    </div>
-                    <div class="skills__category">
-                        <h3 class="skills__cat-title">Languages</h3>
-                        <div class="skills__tags">
-                            <span class="skill-tag"><i class="fa-solid fa-language"></i> Portuguese (native)</span>
-                            <span class="skill-tag"><i class="fa-solid fa-language"></i> English (fluent)</span>
-                            <span class="skill-tag"><i class="fa-solid fa-language"></i> Spanish
-                                (intermediate)</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="section contact" id="contact">
-            <div class="contact__container">
-                <span class="section__label"><i class="fa-solid fa-paper-plane"></i> Contact</span>
-                <h2 class="section__title">Let's talk?</h2>
-                <p class="section__description">
-                    If you're looking for a UX Designer who combines user-centered design with business acumen
-                    and technical skill, let's talk.
+        <section class="hero" id="home" aria-label="Introduction">
+            <ul class="hero__meta" data-hero-fade>
+                <li><span>(01)</span> Product design</li>
+                <li><span>(02)</span> Front-end engineering</li>
+                <li><span>(03)</span> Growth &amp; paid media</li>
+                <li>Portfolio 2026</li>
+            </ul>
+            <h1 class="hero__title">
+                <span class="hero__line hero__line--1"><span class="mask"><span>João Pedro</span></span></span>
+                <span class="hero__line hero__line--2">
+                    <span class="hero__pill" aria-hidden="true"><img src="../img/opt/portrait.webp" width="423" height="586" alt=""></span>
+                    <span class="mask"><span>Terra</span></span>
+                </span>
+            </h1>
+            <div class="hero__foot">
+                <p class="hero__intro" data-hero-fade>
+                    UX &amp; Product Designer, software engineer and growth specialist. I design it, build it and put
+                    money behind it to prove it works.
                 </p>
-                <div class="contact__actions">
-                    <button class="btn btn--primary botaoCopiar" value="jpsilvaterra.js@gmail.com" type="button">
-                        <i class="fa-solid fa-envelope"></i> jpsilvaterra.js@gmail.com
-                    </button>
+                <p class="hero__status" data-hero-fade><span class="dot" aria-hidden="true"></span>Available for projects in 2026</p>
+                <a class="hero__scroll" href="#manifesto" data-hero-fade aria-label="Scroll to the manifesto">
+                    <span>Scroll</span><span class="hero__scroll-line" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="manifesto" id="manifesto" aria-label="Manifesto">
+            <p class="manifesto__kicker"><span class="dot" aria-hidden="true"></span>About</p>
+            <p class="manifesto__text" data-words>
+                I design products, write their code and put real money behind them to prove they work. I spent two
+                and a half years at TOTVS modernizing legacy systems. Since 2017, I've managed over R$2.2 million in
+                paid media that turned into R$32 million in revenue for my clients. Beautiful design that doesn't
+                convert is just decoration.
+            </p>
+        </section>
+
+        <section class="stats" aria-label="Numbers">
+            <div class="stats__lead">
+                <span class="stat__value stat__value--xl"><span data-count="32" data-prefix="R$" data-suffix="M">R$32M</span><span class="plus">+</span></span>
+                <p class="stats__lead-label">in revenue generated for my clients through the paid media I managed.</p>
+            </div>
+            <div class="stats__grid">
+                <div class="stat">
+                    <span class="stat__value"><span data-count="2.2" data-decimals="1" data-prefix="R$" data-suffix="M">R$2.2M</span><span class="plus">+</span></span>
+                    <span class="stat__label">invested in paid media for clients</span>
                 </div>
-                <div class="contact__socials">
-                    <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank"
-                        class="contact__social-link" aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin"></i> LinkedIn
-                    </a>
-                    <a href="https://www.behance.net/joaopedroterra" target="_blank" class="contact__social-link"
-                        aria-label="Behance">
-                        <i class="fa-brands fa-behance"></i> Behance
-                    </a>
-                    <a href="https://github.com/jpsilvaterra" target="_blank" class="contact__social-link"
-                        aria-label="GitHub">
-                        <i class="fa-brands fa-github"></i> GitHub
-                    </a>
-                    <a href="https://www.instagram.com/joao.pedro.terra/" target="_blank"
-                        class="contact__social-link" aria-label="Instagram">
-                        <i class="fa-brands fa-instagram"></i> Instagram
-                    </a>
+                <div class="stat">
+                    <span class="stat__value"><span data-count="200">200</span><span class="plus">+</span></span>
+                    <span class="stat__label">cities served</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__value"><span data-count="12">12</span></span>
+                    <span class="stat__label">Brazilian states</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__value"><span data-count="4000">4,000</span><span class="plus">+</span></span>
+                    <span class="stat__label">orders on my own products across Brazil, Europe, LATAM and the US</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__value"><span data-count="100" data-prefix="R$" data-suffix="k">R$100k</span><span class="plus">+</span></span>
+                    <span class="stat__label">in revenue from my own venture</span>
                 </div>
             </div>
         </section>
 
-        <a href="#home" class="back-to-top" aria-label="Back to top">
-            <i class="fa-solid fa-arrow-up"></i>
-        </a>
+        <section class="work" id="work" aria-labelledby="t-work">
+            <header class="section-head">
+                <span class="section-head__num">01</span>
+                <h2 class="section-head__title" id="t-work"><span class="mask"><span>Selected</span></span><span class="mask"><span>work</span></span></h2>
+                <p class="section-head__note">Four projects where I designed, built and measured the result.</p>
+            </header>
 
+            <div class="cases">
+                <article class="case" style="--tint:#2A140A">
+                    <div class="case__inner">
+                        <div class="case__top">
+                            <span class="case__num">01 / 04</span>
+                            <span class="case__tags">Strategy · UX/UI · Dev · Paid media</span>
+                        </div>
+                        <a class="case__media" href="https://marcaprotegida.shop/" target="_blank" rel="noopener" data-cursor="Visit" aria-label="Visit the Marca Protegida website">
+                            <img src="../img/opt/case-marcaprotegida.webp" width="1280" height="900" alt="Marca Protegida website homepage" loading="lazy" decoding="async">
+                        </a>
+                        <div class="case__info">
+                            <h3 class="case__title">Marca<br>Protegida</h3>
+                            <div class="case__desc">
+                                <p>Website, tracking and paid media for a trademark and patent registration network. Then landing pages and campaigns for each unit, in cities across Brazil.</p>
+                                <div class="case__links">
+                                    <a class="pill" href="https://marcaprotegida.shop/" target="_blank" rel="noopener" data-magnetic>Visit site ↗</a>
+                                    <a class="pill pill--ghost" href="https://www.behance.net/gallery/209181241/Landing-Page-Marca-Protegida" target="_blank" rel="noopener" data-magnetic>Behance ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case" style="--tint:#11161D">
+                    <div class="case__inner">
+                        <div class="case__top">
+                            <span class="case__num">02 / 04</span>
+                            <span class="case__tags">UX/UI · Dev · Tracking · Paid media</span>
+                        </div>
+                        <a class="case__media" href="https://adrianamaziero.com.br/" target="_blank" rel="noopener" data-cursor="Visit" aria-label="Visit the MS Construtora website">
+                            <img src="../img/opt/case-msconstrutora.webp" width="1280" height="900" alt="MS Construtora website homepage" loading="lazy" decoding="async">
+                        </a>
+                        <div class="case__info">
+                            <h3 class="case__title">MS<br>Construtora</h3>
+                            <div class="case__desc">
+                                <p>A website to sell triplex homes in Curitiba with a single goal: a booked visit. Full tracking to know which ad every lead came from.</p>
+                                <div class="case__links">
+                                    <a class="pill" href="https://adrianamaziero.com.br/" target="_blank" rel="noopener" data-magnetic>Visit site ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case" style="--tint:#1A150D">
+                    <div class="case__inner">
+                        <div class="case__top">
+                            <span class="case__num">03 / 04</span>
+                            <span class="case__tags">Information architecture · UI · Case study</span>
+                        </div>
+                        <a class="case__media" href="https://www.behance.net/gallery/208975761/AgroTech-Site-Agro" target="_blank" rel="noopener" data-cursor="View case" aria-label="View the AgroTech case on Behance">
+                            <img src="../img/opt/case-agrotech.webp" width="1120" height="798" alt="AgroTech redesign home screen" loading="lazy" decoding="async">
+                        </a>
+                        <div class="case__info">
+                            <h3 class="case__title">Agro<br>Tech</h3>
+                            <div class="case__desc">
+                                <p>A redesign of an agribusiness company's corporate website: rebuilt information architecture and navigation designed to turn visitors into leads.</p>
+                                <div class="case__links">
+                                    <a class="pill" href="https://www.behance.net/gallery/208975761/AgroTech-Site-Agro" target="_blank" rel="noopener" data-magnetic>View case ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case" style="--tint:#0D1218">
+                    <div class="case__inner">
+                        <div class="case__top">
+                            <span class="case__num">04 / 04</span>
+                            <span class="case__tags">Concept · Landing page · Visual direction</span>
+                        </div>
+                        <a class="case__media" href="https://www.behance.net/gallery/209408355/League-of-Legends-Wild-Rift-Landing-Page" target="_blank" rel="noopener" data-cursor="View case" aria-label="View the Wild Rift case on Behance">
+                            <img src="../img/opt/case-wildrift.webp" width="1116" height="783" alt="Concept landing page for League of Legends: Wild Rift" loading="lazy" decoding="async">
+                        </a>
+                        <div class="case__info">
+                            <h3 class="case__title">Wild<br>Rift</h3>
+                            <div class="case__desc">
+                                <p>A concept landing page for League of Legends: Wild Rift. A cinematic opening that shows what the game is and where to download it in a single scroll.</p>
+                                <div class="case__links">
+                                    <a class="pill" href="https://www.behance.net/gallery/209408355/League-of-Legends-Wild-Rift-Landing-Page" target="_blank" rel="noopener" data-magnetic>View case ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="marquee" aria-label="Brands I've worked with">
+            <div class="marquee__track" aria-hidden="true">
+                <span>TOTVS</span><i>✦</i><span>Marca Protegida</span><i>✦</i><span>Alares</span><i>✦</i><span>Empire Odontologia</span><i>✦</i><span>MS Construtora</span><i>✦</i>
+                <span>TOTVS</span><i>✦</i><span>Marca Protegida</span><i>✦</i><span>Alares</span><i>✦</i><span>Empire Odontologia</span><i>✦</i><span>MS Construtora</span><i>✦</i>
+            </div>
+            <p class="sr">TOTVS, Marca Protegida, Alares, Empire Odontologia and MS Construtora.</p>
+        </section>
+
+        <section class="archive" id="archive" aria-labelledby="t-archive">
+            <div class="archive__pin">
+                <header class="section-head section-head--row">
+                    <span class="section-head__num">02</span>
+                    <h2 class="section-head__title" id="t-archive"><span class="mask"><span>Archive</span></span></h2>
+                    <p class="section-head__note">Studies and code projects. Where I learned to build what I design.</p>
+                </header>
+                <div class="archive__viewport">
+                    <ul class="archive__track">
+                        <li class="tile"><a href="https://jpsilvaterra.github.io/HumanFlightBootstrap/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-humanflight.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">Human Flight</span><span class="tile__stack">Bootstrap</span></span></a></li>
+                        <li class="tile"><a href="https://busca-cep-react-beryl.vercel.app/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-buscacep.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">BuscaCEP</span><span class="tile__stack">React</span></span></a></li>
+                        <li class="tile"><a href="https://iphonecalculator-fawn.vercel.app/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-calculadora.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">iPhone Calculator</span><span class="tile__stack">React</span></span></a></li>
+                        <li class="tile"><a href="https://pokedex-angular-seven.vercel.app/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-pokedex.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">Pokédex</span><span class="tile__stack">Angular</span></span></a></li>
+                        <li class="tile"><a href="https://to-do-list-angular-app.vercel.app/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-todo.webp" width="760" height="443" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">To-do List</span><span class="tile__stack">Angular</span></span></a></li>
+                        <li class="tile"><a href="https://jpsilvaterra.github.io/frontendloginform/" target="_blank" rel="noopener" data-cursor="Open"><span class="tile__img"><img src="../img/opt/arc-login.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">Login Screen</span><span class="tile__stack">HTML · CSS · JS</span></span></a></li>
+                        <li class="tile"><a href="https://github.com/jpsilvaterra/Indewatt---Parking-Sensor" target="_blank" rel="noopener" data-cursor="Code"><span class="tile__img"><img src="../img/opt/arc-indewatt.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">Indewatt</span><span class="tile__stack">IoT</span></span></a></li>
+                        <li class="tile"><a href="https://github.com/jpsilvaterra" target="_blank" rel="noopener" data-cursor="Code"><span class="tile__img"><img src="../img/opt/arc-agiliza.webp" width="760" height="430" alt="" loading="lazy"></span><span class="tile__meta"><span class="tile__name">Agiliza UniFIO</span><span class="tile__stack">PHP</span></span></a></li>
+                        <li class="tile tile--end"><a href="https://github.com/jpsilvaterra" target="_blank" rel="noopener" data-cursor="GitHub"><span class="tile__end">All on<br>GitHub ↗</span></a></li>
+                    </ul>
+                </div>
+                <div class="archive__progress" aria-hidden="true">
+                    <span class="archive__bar"><i></i></span>
+                    <span class="archive__hint archive__hint--desk">Scroll to browse</span>
+                    <span class="archive__hint archive__hint--touch">Swipe sideways</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="exp" id="experience" aria-labelledby="t-exp">
+            <header class="section-head">
+                <span class="section-head__num">03</span>
+                <h2 class="section-head__title" id="t-exp"><span class="mask"><span>Experience</span></span></h2>
+                <p class="section-head__note">Product, performance and engineering. Three areas that usually live in three different people.</p>
+            </header>
+            <ul class="exp__list">
+                <li class="exp__row">
+                    <span class="exp__years">2017 / now</span>
+                    <span class="exp__role">Founder, Performance &amp; Growth</span>
+                    <span class="exp__org">Own agency</span>
+                    <span class="exp__desc">10+ clients, R$2.2M in paid media and R$32M in revenue generated, across 200+ cities in 12 states. Incorporated in 2025.</span>
+                </li>
+                <li class="exp__row">
+                    <span class="exp__years">2024 / now</span>
+                    <span class="exp__role">Digital Product Creator</span>
+                    <span class="exp__org">Own business</span>
+                    <span class="exp__desc">R$100K+ in revenue and 4,000+ orders from my own products, sold across Brazil, Europe, LATAM and the US.</span>
+                </li>
+                <li class="exp__row">
+                    <span class="exp__years">2023 / 2026</span>
+                    <span class="exp__role">UX Designer</span>
+                    <span class="exp__org">TOTVS</span>
+                    <span class="exp__desc">Legacy system modernization, research with colorblind users and a component library.</span>
+                </li>
+                <li class="exp__row">
+                    <span class="exp__years">2022 / 2023</span>
+                    <span class="exp__role">Digital Performance Analyst</span>
+                    <span class="exp__org">Alares</span>
+                    <span class="exp__desc">Paid media on Meta, Google, LinkedIn and TikTok, SEO, funnels and part of the company's acquisition audit.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="edu" id="education" aria-labelledby="t-edu">
+            <header class="section-head">
+                <span class="section-head__num">04</span>
+                <h2 class="section-head__title" id="t-edu"><span class="mask"><span>Education</span></span></h2>
+                <p class="section-head__note">Software engineering at the core, design and data on top. 30+ certifications along the way.</p>
+            </header>
+            <ul class="exp__list">
+                <li class="exp__row">
+                    <span class="exp__years">2021 / 2025</span>
+                    <span class="exp__role">Software Engineering</span>
+                    <span class="exp__org">UNIFIO</span>
+                    <span class="exp__desc">B.Sc., completed. Where I learned to build what I design.</span>
+                </li>
+                <li class="exp__row">
+                    <span class="exp__years">2016 / 2019</span>
+                    <span class="exp__role">Web Development</span>
+                    <span class="exp__org">ETEC</span>
+                    <span class="exp__desc">Technical degree, completed, at ETEC Jacinto Ferreira de Sá. The first website I ever shipped.</span>
+                </li>
+            </ul>
+            <div class="edu__courses">
+                <div class="edu__aside">
+                    <p class="edu__kicker">Courses and certifications</p>
+                    <p class="edu__count">30<span class="plus">+</span></p>
+                    <p class="edu__langs">Portuguese, native<br>English, fluent<br>Spanish, intermediate</p>
+                </div>
+                <ul class="courses">
+                    <li><span class="courses__name">UX Design and UX Research</span><span class="courses__org">Alura</span></li>
+                    <li><span class="courses__name">User Experience and Design Thinking</span><span class="courses__org">FIAP</span></li>
+                    <li><span class="courses__name">DevOps &amp; Agile Culture</span><span class="courses__org">FIAP</span></li>
+                    <li><span class="courses__name">Fullstack JavaScript Developer</span><span class="courses__org">OneBitCode</span></li>
+                    <li><span class="courses__name">Fullstack Java + Angular Bootcamp</span><span class="courses__org">Santander</span></li>
+                    <li><span class="courses__name">Scrum</span><span class="courses__org">DIO</span></li>
+                    <li><span class="courses__name">AWS</span><span class="courses__org">Amazon</span></li>
+                    <li><span class="courses__name">Oracle Database</span><span class="courses__org">Oracle</span></li>
+                    <li><span class="courses__name">Red Hat Linux</span><span class="courses__org">Red Hat</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contact" id="contact" aria-labelledby="t-contact">
+            <p class="contact__kicker"><span class="dot" aria-hidden="true"></span>Available for projects</p>
+            <h2 class="contact__title" id="t-contact">
+                <span class="mask"><span>Let's</span></span>
+                <span class="mask"><span>talk</span></span>
+            </h2>
+            <button class="contact__email" type="button" data-email="jpsilvaterra.js@gmail.com" data-magnetic data-cursor="Copy">
+                <span class="contact__email-text" data-label-done="Email copied ✓">jpsilvaterra.js@gmail.com</span>
+            </button>
+            <div class="contact__foot">
+                <ul class="contact__socials">
+                    <li><a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-terra-7303b4232/" target="_blank" rel="noopener" class="u">LinkedIn</a></li>
+                    <li><a href="https://www.behance.net/joaopedroterra" target="_blank" rel="noopener" class="u">Behance</a></li>
+                    <li><a href="https://github.com/jpsilvaterra" target="_blank" rel="noopener" class="u">GitHub</a></li>
+                    <li><a href="https://www.instagram.com/joao.pedro.terra/" target="_blank" rel="noopener" class="u">Instagram</a></li>
+                    <li><a href="../document/Resume-JoaoPedroSilvaTerra-EN.pdf" target="_blank" rel="noopener" class="u">Résumé</a></li>
+                </ul>
+                <div class="contact__meta">
+                    <span>Ourinhos, BR <time data-clock>--:--</time></span>
+                    <span>© 2026 João Pedro Silva Terra</span>
+                    <a href="#home" class="u">Back to top ↑</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer__container">
-            <p class="footer__copy">João Pedro Silva Terra © 2025</p>
-            <p class="footer__sub">Ourinhos, SP · Brazil</p>
-        </div>
-    </footer>
+    <p class="sr" aria-live="polite" data-announce></p>
 
-    <script src="https://kit.fontawesome.com/b4aee6e34b.js" crossorigin="anonymous"></script>
-    <script src="../js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+    <script src="../js/main.js" defer></script>
 </body>
 
 </html>
