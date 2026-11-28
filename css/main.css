@@ -469,12 +469,13 @@ html:not(.js) .marquee__track, html.nogsap .marquee__track { animation: marquee 
 
 /* ── Habilidades ── */
 .skills { padding: clamp(4rem, 9vw, 8rem) 0 clamp(4rem, 10vw, 8rem); position: relative; z-index: 2; background: var(--bg); border-top: 1px solid var(--line); }
-.langs { display: grid; padding: 0 var(--pad); border-bottom: 1px solid var(--line); }
-.langs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 1rem; padding: clamp(1rem, 2vw, 1.75rem) 0; border-top: 1px solid var(--line); transition: opacity 300ms ease; }
-.langs__name { display: block; font-family: var(--display); font-stretch: 112%; font-weight: 800; text-transform: uppercase; font-size: clamp(2.5rem, 8.5vw, 9rem); line-height: 0.88; letter-spacing: -0.045em; padding-top: 0.06em; }
-.langs__level { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-2); }
-.langs li:first-child .langs__level { color: var(--accent); }
-@media (hover: hover) and (pointer: fine) { .langs:hover li:not(:hover) { opacity: 0.35; } }
+.langs { display: grid; grid-template-columns: 1fr 2.4fr; gap: var(--pad); margin-top: clamp(3rem, 6vw, 5rem); padding: 0 var(--pad); }
+.langs__title { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-2); }
+.langs__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--pad); }
+.langs__list li { display: grid; gap: 0.3rem; padding: 1rem 0; border-top: 1px solid var(--line); transition: opacity 300ms ease; }
+.langs__name { font-weight: 500; line-height: 1.3; }
+.langs__level { color: var(--fg-2); font-size: 0.875rem; }
+@media (hover: hover) and (pointer: fine) { .langs__list:hover li:not(:hover) { opacity: 0.4; } }
 
 .ai { margin: clamp(2.5rem, 5vw, 4.5rem) var(--pad) 0; padding: clamp(1.5rem, 3vw, 2.75rem); background: var(--bg-2); border: 1px solid var(--line); border-radius: 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
 .ai__head { display: grid; gap: 1rem; }
@@ -482,7 +483,7 @@ html:not(.js) .marquee__track, html.nogsap .marquee__track { animation: marquee 
 .ai__lead { font-size: clamp(1.0625rem, 1.5vw, 1.375rem); line-height: 1.4; letter-spacing: -0.01em; max-width: 34ch; }
 .ai .tags li { color: var(--fg); border-color: rgba(237, 234, 228, 0.26); }
 
-.stack { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem) var(--pad); padding: clamp(2.5rem, 5vw, 4rem) var(--pad) 0; }
+.stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem) var(--pad); padding: clamp(2.5rem, 5vw, 4rem) var(--pad) 0; }
 .stack__group { display: grid; gap: 1rem; align-content: start; }
 .stack__title { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
 .tags { display: flex; flex-wrap: wrap; gap: 0.45rem; align-content: start; }
@@ -555,7 +556,8 @@ html:not(.js) .marquee__track, html.nogsap .marquee__track { animation: marquee 
     .edu__kicker { grid-column: 1 / -1; }
     .courses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .ai { grid-template-columns: 1fr; }
-    .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stack { grid-template-columns: 1fr; }
+    .langs { grid-template-columns: 1fr; gap: 1rem; }
 }
 
 @media (max-width: 760px) {
@@ -581,9 +583,8 @@ html:not(.js) .marquee__track, html.nogsap .marquee__track { animation: marquee 
     .exp__desc { grid-column: auto; }
     .courses { column-gap: 1.25rem; }
     .courses__name { font-size: 0.9375rem; }
-    .langs li { grid-template-columns: 1fr; gap: 0.55rem; padding: 1.1rem 0; }
-    .langs__name { font-size: 10.5vw; }
-    .stack { grid-template-columns: 1fr; }
+    .langs__list { column-gap: 1.25rem; }
+    .langs__name { font-size: 0.9375rem; }
     .tags li { font-size: 0.8125rem; }
     .contact__title .mask:last-child { text-align: left; }
     .manifesto__text { text-indent: 0; }

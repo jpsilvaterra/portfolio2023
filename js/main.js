@@ -198,7 +198,7 @@
     });
 
     // Títulos de seção sobem por trás da máscara
-    $$('.section-head__title, .contact__title, .langs').forEach(title => {
+    $$('.section-head__title, .contact__title').forEach(title => {
         gsap.fromTo($$('.mask > span', title), { yPercent: 120, y: 0 }, {
             yPercent: 0, y: 0, duration: 1.25, ease: 'expo.out', stagger: 0.09,
             scrollTrigger: { trigger: title, start: 'top 88%', once: true },
